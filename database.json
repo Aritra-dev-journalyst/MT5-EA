@@ -1,0 +1,57 @@
+[
+  {
+    "ticket": 6439018802,
+    "symbol": "EURUSD",
+    "type": 0,
+    "volume": 0.1,
+    "price": 1.1799,
+    "profit": 0,
+    "time": 1770134221,
+    "userId": "user_abc123",
+    "receivedAt": "2026-02-03T13:57:02.608Z"
+  },
+  {
+    "ticket": 6439562157,
+    "symbol": "EURUSD",
+    "type": 0,
+    "volume": 0.1,
+    "price": 1.17803,
+    "profit": 0,
+    "time": 1770135054,
+    "userId": "user_abc123",
+    "receivedAt": "2026-02-03T14:10:57.583Z"
+  },
+  {
+    "ticket": 6461350472,
+    "symbol": "EURUSD",
+    "type": 0,
+    "volume": 0.1,
+    "price": 1.18322,
+    "profit": 0,
+    "time": 1770195767,
+    "userId": "user_abc123",
+    "receivedAt": "2026-02-04T07:02:50.063Z"
+  },
+  {
+    "ticket": 6461880963,
+    "symbol": "USDCHF",
+    "type": 0,
+    "volume": 0.1,
+    "price": 0.77573,
+    "profit": 0,
+    "time": 1770197367,
+    "userId": "user_abc123",
+    "receivedAt": "2026-02-04T07:29:30.064Z"
+  },
+  {
+    "ticket": 6461968892,
+    "symbol": "USDCNH",
+    "type": 0,
+    "volume": 0.1,
+    "price": 6.93477,
+    "profit": 0,
+    "time": 1770197596,
+    "userId": "user_abc123",
+    "receivedAt": "2026-02-04T07:33:21.883Z"
+  }
+]
